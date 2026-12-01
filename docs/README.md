@@ -7,7 +7,7 @@ Thematisch gegliederter Lernkurs in deutscher Sprache.
 ![category](https://img.shields.io/badge/category-education-blue?style=flat-square)
 ![language](https://img.shields.io/badge/language-DE-blue?style=flat-square)
 ![level](https://img.shields.io/badge/level-university-blue?style=flat-square)
-![subject](https://img.shields.io/badge/subject-Maschinenbau-blue?style=flat-square)
+![subject](https://img.shields.io/badge/subject-Mechanical%20Engineering-blue?style=flat-square)
 ![modules](https://img.shields.io/badge/modules-16-blue?style=flat-square)
 ![lessons](https://img.shields.io/badge/lessons-85-blue?style=flat-square)
 ![license](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-green?style=flat-square)
@@ -32,7 +32,7 @@ Dieser Kurs umfasst 85 Lektionen in 16 Modulen. Die Materialien können der Reih
 | Feld | Bedeutung |
 |---|---|
 | `document_id` | Kursübergreifend eindeutige Dokumentkennung |
-| `series_id` | Document-ID des ersten Kursdokuments |
+| `series_id` | Document-ID des Serienankers (bei nummerierter Struktur: Kursübersicht) |
 | `series_part` | Fortlaufende Position ab 1 |
 | `document_version` | Dokumentversion |
 | `language`, `study_level` | Sprache und Bildungsniveau |
@@ -47,7 +47,7 @@ Dieser Kurs umfasst 85 Lektionen in 16 Modulen. Die Materialien können der Reih
 - `data/` – JavaScript-Datendateien für den Reader
 - `media/img/` – sämtliche Bilder des jeweiligen Kurses
 - `docs/` – öffentliche Dokumentation
-- `master/` – Markdown-Lektionen und Anhänge; `master/pages/` für kursbezogene Hilfsseiten
+- `master/` – nummerierte Markdown-Dokumente in Lesereihenfolge: Einführung, Übersicht, Lektionen, Studienweg und Quellen
 
 </details>
 
